@@ -13,6 +13,10 @@ export const topLevelNav = [
     title: "Validators",
     href: "/validator/setup/overview/",
   },
+  {
+    title: "My Section",
+    href: "/customize/",
+  }
 ];
 
 export const getNavigation = (section) => {
@@ -634,7 +638,21 @@ export const getNavigation = (section) => {
       ],
     });
   }
-
+  if (section === "customize") {
+    nav.push({
+      header: "My Section",
+      children: [
+        {
+          title: "Hello world",
+          href: "/customize/hello/",
+        },
+        {
+          title: "Another Page",
+          href: "/customize/another-page/",
+        },
+      ],
+    });
+  }
   nav.push({
     header: "Resources",
     children: [
